@@ -121,12 +121,19 @@ AntV Infographic 提供了多项能力，便于与 AI 大模型集成：
 
 ### Claude Code
 
-> 我们暂未提供 claude marketplace，因此需要手动集成。
+> 已提供 Claude marketplace，可通过 marketplace 安装，也可继续手动集成。
+
+```bash
+/plugin marketplace add https://github.com/antvis/Infographic.git
+/plugin install antv-infographic-skills@antv-infographic
+```
+
+手动集成：
 
 ```bash
 set -e
 
-VERSION=0.2.4 # 替换为最新版本号，例如 0.2.4
+VERSION=0.2.4 # 替换为最新版本号，例如 0.2.14
 BASE_URL=https://github.com/antvis/Infographic/releases/download
 mkdir -p .claude/skills
 
